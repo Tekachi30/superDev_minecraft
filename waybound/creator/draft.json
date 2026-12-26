@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "id": "waybound:quests",
+  "revision": 2,
+  "title": "Quests",
+  "chapters": [
+    {
+      "id": "waybound:first_frontier",
+      "title": "The First Frontier",
+      "ownership": "party",
+      "introduction": "Every journey begins with a small step.",
+      "completion": "You are ready for the road ahead."
+    }
+  ],
+  "types": [
+    {
+      "id": "waybound:gathering",
+      "title": {
+        "translate": "waybound.type.gathering"
+      }
+    }
+  ],
+  "quests": [
+    {
+      "id": "waybound:into_the_pines",
+      "title": "Into the pines",
+      "description": "Gather what you need for the road ahead.",
+      "hint": "Gather sixteen spruce logs first. Then use some of them to craft a campfire.",
+      "latch_tasks": true,
+      "chapter": "waybound:first_frontier",
+      "ownership": "party",
+      "objectives": [
+        {
+          "id": "waybound:logs",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "minecraft:spruce_log",
+            "count": 16
+          }
+        },
+        {
+          "id": "waybound:campfire",
+          "type": "waybound:craft",
+          "version": 1,
+          "data": {
+            "item": "minecraft:campfire",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "waybound:provisions",
+          "type": "waybound:item",
+          "version": 1,
+          "data": {
+            "item": "minecraft:baked_potato",
+            "count": 16
+          }
+        },
+        {
+          "id": "waybound:experience",
+          "type": "waybound:xp",
+          "version": 1,
+          "data": {
+            "points": 100
+          }
+        }
+      ]
+    },
+    {
+      "id": "waybound:timber_supply",
+      "title": "Timber supply",
+      "type": "waybound:gathering",
+      "ownership": "party",
+      "objectives": [
+        {
+          "id": "waybound:logs",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "minecraft:oak_log",
+            "count": 32
+          }
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "waybound:light_the_way",
+      "title": "Light the way",
+      "description": "Keep a few torches ready for the journey.",
+      "chapter": "waybound:first_frontier",
+      "ownership": "party",
+      "prerequisites": {
+        "mode": "all",
+        "quests": [
+          "waybound:into_the_pines"
+        ]
+      },
+      "objectives": [
+        {
+          "id": "waybound:torches",
+          "type": "waybound:have",
+          "version": 1,
+          "data": {
+            "item": "minecraft:torch",
+            "count": 8
+          }
+        }
+      ],
+      "rewards": []
+    }
+  ]
+}

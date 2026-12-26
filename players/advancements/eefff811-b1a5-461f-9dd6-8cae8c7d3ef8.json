@@ -2589,7 +2589,8 @@
   "minecraft:husbandry/bred_all_animals": {
     "criteria": {
       "minecraft:cow": "2026-12-20 21:48:21 +0700",
-      "minecraft:chicken": "2026-12-20 16:46:52 +0700"
+      "minecraft:chicken": "2026-12-20 16:46:52 +0700",
+      "minecraft:sheep": "2026-12-24 17:25:14 +0700"
     },
     "done": false
   },
@@ -2743,25 +2744,43 @@
     },
     "done": true
   },
-  "minecraft:husbandry/wax_on": {
+  "minecraft:recipes/transportation/carrot_on_a_stick": {
     "criteria": {
-      "wax_on": "2026-12-20 21:59:38 +0700"
-    },
-    "done": true
-  },
-  "minecraft:nether/explore_nether": {
-    "criteria": {
-      "minecraft:soul_sand_valley": "2026-12-20 21:52:31 +0700"
-    },
-    "done": false
-  },
-  "minecraft:nether/root": {
-    "criteria": {
-      "entered_nether": "2026-12-20 21:52:30 +0700"
+      "has_carrot": "2026-12-20 20:29:17 +0700"
     },
     "done": true
   },
   "minecraft:recipes/brewing/glistering_melon_slice": {
+    "criteria": {
+      "has_melon": "2026-12-20 20:29:37 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/melon": {
+    "criteria": {
+      "has_melon": "2026-12-20 20:29:37 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/baked_potato": {
+    "criteria": {
+      "has_potato": "2026-12-20 20:29:37 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/baked_potato_from_campfire_cooking": {
+    "criteria": {
+      "has_potato": "2026-12-20 20:29:37 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/baked_potato_from_smoking": {
+    "criteria": {
+      "has_potato": "2026-12-20 20:29:37 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/melon_seeds": {
     "criteria": {
       "has_melon": "2026-12-20 20:29:37 +0700"
     },
@@ -2821,18 +2840,6 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/melon": {
-    "criteria": {
-      "has_melon": "2026-12-20 20:29:37 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/beehive": {
-    "criteria": {
-      "has_honeycomb": "2026-12-20 21:59:36 +0700"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/deepslate_brick_wall": {
     "criteria": {
       "has_deepslate_bricks": "2026-12-20 20:48:14 +0700"
@@ -2851,39 +2858,9 @@
     },
     "done": true
   },
-  "minecraft:recipes/decorations/honeycomb_block": {
+  "minecraft:nether/root": {
     "criteria": {
-      "has_honeycomb": "2026-12-20 21:59:36 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/baked_potato": {
-    "criteria": {
-      "has_potato": "2026-12-20 20:29:37 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/baked_potato_from_campfire_cooking": {
-    "criteria": {
-      "has_potato": "2026-12-20 20:29:37 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/baked_potato_from_smoking": {
-    "criteria": {
-      "has_potato": "2026-12-20 20:29:37 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/melon_seeds": {
-    "criteria": {
-      "has_melon": "2026-12-20 20:29:37 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/transportation/carrot_on_a_stick": {
-    "criteria": {
-      "has_carrot": "2026-12-20 20:29:17 +0700"
+      "entered_nether": "2026-12-20 21:52:30 +0700"
     },
     "done": true
   },
@@ -2893,5 +2870,47 @@
     },
     "done": true
   },
-  "DataVersion": 5141
+  "minecraft:nether/explore_nether": {
+    "criteria": {
+      "minecraft:soul_sand_valley": "2026-12-20 21:52:31 +0700"
+    },
+    "done": false
+  },
+  "minecraft:recipes/decorations/beehive": {
+    "criteria": {
+      "has_honeycomb": "2026-12-20 21:59:36 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/honeycomb_block": {
+    "criteria": {
+      "has_honeycomb": "2026-12-20 21:59:36 +0700"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/wax_on": {
+    "criteria": {
+      "wax_on": "2026-12-20 21:59:38 +0700"
+    },
+    "done": true
+  },
+  "jodek:init/team": {
+    "criteria": {
+      "init_team": "2026-12-24 16:51:27 +0700"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/plant_seed": {
+    "criteria": {
+      "wheat": "2026-12-24 16:53:50 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/composter": {
+    "criteria": {
+      "has_wood_slab": "2026-12-25 20:15:03 +0700"
+    },
+    "done": true
+  },
+  "DataVersion": 5136
 }

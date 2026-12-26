@@ -1454,12 +1454,6 @@
     },
     "done": true
   },
-  "minecraft:husbandry/plant_seed": {
-    "criteria": {
-      "wheat": "2026-12-20 21:14:00 +0700"
-    },
-    "done": true
-  },
   "minecraft:recipes/misc/paper": {
     "criteria": {
       "has_reeds": "2026-12-20 20:52:23 +0700"
@@ -1478,5 +1472,23 @@
     },
     "done": true
   },
-  "DataVersion": 5141
+  "minecraft:husbandry/plant_seed": {
+    "criteria": {
+      "wheat": "2026-12-20 21:14:00 +0700"
+    },
+    "done": true
+  },
+  "jodek:init/team": {
+    "criteria": {
+      "init_team": "2026-12-25 21:00:20 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cake": {
+    "criteria": {
+      "has_egg": "2026-12-25 21:00:36 +0700"
+    },
+    "done": true
+  },
+  "DataVersion": 5136
 }
